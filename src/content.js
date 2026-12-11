@@ -194,7 +194,7 @@ export const content = {
       ],
     },
     {
-      role: 'Provider Ops & Capabilities Consultant',
+      role: 'Provider Ops & Capabilities Manager',
       org: 'UnitedHealthcare Community & State',
       location: 'Minnetonka, MN (Remote)',
       start: '2025-05',
@@ -224,7 +224,7 @@ export const content = {
       ],
     },
     {
-      role: 'Senior EPMO Analyst',
+      role: 'Senior EPMO Consultant',
       org: 'NYU Langone Health',
       location: 'New York, NY (Remote)',
       start: '2023-11',
